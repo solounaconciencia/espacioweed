@@ -270,7 +270,7 @@ function renderProductos(lista) {
         ${promoLabel}
         ${badgeDropshipping}
         <div style="position: relative;">
-          <img src="${imgUrl}" loading="lazy" alt="${p.NOMBRE}" onerror="this.src='https://i.postimg.cc/hj6mws46/Logoew.png'">
+          <img src="${imgUrl}" loading="lazy" referrerpolicy="no-referrer" alt="${p.NOMBRE}" onerror="this.src='https://i.postimg.cc/hj6mws46/Logoew.png'">
           <button class="btn-quick-add" onclick="event.stopPropagation(); agregarAlCarrito('${p.SKU}')" title="Añadir rápido">
             <i class="fas fa-cart-plus"></i>
           </button>
@@ -310,7 +310,7 @@ function abrirDetalle(sku) {
     // Construcción del cuerpo (Scrollable)
     detalleBody.innerHTML = `
         <div class="carousel-container">
-            <img src="${currentImages[0]}" id="img-main-detail" class="carousel-img">
+            <img src="${currentImages[0]}" id="img-main-detail" class="carousel-img" referrerpolicy="no-referrer">
             ${currentImages.length > 1 ? `
                 <button class="nav-btn prev" onclick="changeImg(-1)">&#10094;</button>
                 <button class="nav-btn next" onclick="changeImg(1)">&#10095;</button>
